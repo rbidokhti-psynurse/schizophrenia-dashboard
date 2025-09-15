@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تشخیص‌ها و مداخلات پرستاری در اسکیزوفرنی</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Persian Font: Lalezar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap" rel="stylesheet">
+    <style>
+        /* Applying the Lalezar font to the body */
+        body {
+            font-family: 'Lalezar', cursive;
+            background-color: #f0f4f8;
+            scroll-behavior: smooth;
+        }
+        /* Style for the active/selected card */
+        .card-active {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-color: #3b82f6; /* Blue-500 */
+        }
+        /* Transition for smooth appearance */
+        #details-container {
+            transition: all 0.5s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+        }
+        #details-container.active {
+            max-height: 2000px; /* Large enough to fit content */
+            opacity: 1;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        .readable-text {
+            line-height: 1.8;
+        }
+        .rationale-text {
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-6xl">
+
+        <!-- Header Section -->
+        <header class="text-center mb-8 p-6 bg-gradient-to-br from-white to-blue-50 rounded-2xl shadow-lg">
+            <h1 class="text-4xl md:text-5xl text-blue-600 tracking-wide">داشبورد تشخیص‌های پرستاری در اسکیزوفرنی</h1>
+            <div class="mt-4 text-gray-600 flex justify-center items-center space-x-4 space-x-reverse text-lg">
+                <p><strong>کانال تلگرام:</strong> <a href="https://t.me/psychiatric_nurse" target="_blank" class="text-blue-500 hover:underline">@psychiatric_nurse</a></p>
+                <p><strong>وب‌سایت:</strong> <a href="http://www.psynurse.ir" target="_blank" class="text-blue-500 hover:underline">www.psynurse.ir</a></p>
+            </div>
+        </header>
+
+        <!-- Introduction Section -->
+        <section class="bg-white p-6 rounded-2xl shadow-md mb-8 border-t-4 border-blue-500">
+            <h2 class="text-3xl text-blue-700 mb-4 border-b-2 border-blue-200 pb-2">مقدمه</h2>
+            <p class="text-lg md:text-xl readable-text mb-4">
+                اسکیزوفرنی یک اختلال روان‌پزشکی پیچیده و مزمن است که بر نحوه تفکر، احساس و رفتار فرد تأثیر عمیقی می‌گذارد. این بیماری با مجموعه‌ای از علائم مشخص می‌شود که به دو دسته اصلی تقسیم می‌شوند: <strong>علائم مثبت</strong> و <strong>علائم منفی</strong>.
+            </p>
+        </section>
+
+        <!-- Clickable Cards Section -->
+        <main class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+            <!-- Cards will be dynamically generated here if needed, or static as is -->
+            <!-- Card 1 -->
+            <div class="card-item bg-white rounded-2xl shadow-md p-5 text-center cursor-pointer transition-all duration-300 border-2 border-transparent hover:shadow-xl" data-index="0">
+                <div class="mx-auto bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center">
+                    <svg class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+                </div>
+                <h3 class="text-lg text-blue-700 mt-4">فرآیند تفکر مختل</h3>
+                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-3"><div class="bg-yellow-500 h-2.5 rounded-full" style="width: 60%"></div></div>
+            </div>
+            <!-- Card 2 -->
+            <div class="card-item bg-white rounded-2xl shadow-md p-5 text-center cursor-pointer transition-all duration-300 border-2 border-transparent hover:shadow-xl" data-index="1">
+                 <div class="mx-auto bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center">
+                    <svg class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+                </div>
+                <h3 class="text-lg text-blue-700 mt-4">ادراک حسی مختل</h3>
+                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-3"><div class="bg-yellow-500 h-2.5 rounded-full" style="width: 65%"></div></div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card-item bg-white rounded-2xl shadow-md p-5 text-center cursor-pointer transition-all duration-300 border-2 border-transparent hover:shadow-xl" data-index="2">
+                 <div class="mx-auto bg-red-100 rounded-full h-16 w-16 flex items-center justify-center">
+                    <svg class="h-8 w-8 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+                </div>
+                <h3 class="text-lg text-red-700 mt-4">خطر رفتار خودکشی</h3>
+                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-3"><div class="bg-red-600 h-2.5 rounded-full" style="width: 100%"></div></div>
+            </div>
+            <!-- Card 4 -->
+            <div class="card-item bg-white rounded-2xl shadow-md p-5 text-center cursor-pointer transition-all duration-300 border-2 border-transparent hover:shadow-xl" data-index="3">
+                 <div class="mx-auto bg-orange-100 rounded-full h-16 w-16 flex items-center justify-center">
+                   <svg class="h-8 w-8 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
+                </div>
+                <h3 class="text-lg text-orange-700 mt-4">خطر خشونت به دیگران</h3>
+                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-3"><div class="bg-orange-500 h-2.5 rounded-full" style="width: 85%"></div></div>
+            </div>
+             <!-- Card 5 -->
+            <div class="card-item bg-white rounded-2xl shadow-md p-5 text-center cursor-pointer transition-all duration-300 border-2 border-transparent hover:shadow-xl" data-index="4">
+                 <div class="mx-auto bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center">
+                   <svg class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                </div>
+                <h3 class="text-lg text-blue-700 mt-4">تعامل اجتماعی مختل</h3>
+                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-3"><div class="bg-blue-500 h-2.5 rounded-full" style="width: 40%"></div></div>
+            </div>
+             <!-- Card 6 -->
+            <div class="card-item bg-white rounded-2xl shadow-md p-5 text-center cursor-pointer transition-all duration-300 border-2 border-transparent hover:shadow-xl" data-index="5">
+                 <div class="mx-auto bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center">
+                    <svg class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+                </div>
+                <h3 class="text-lg text-blue-700 mt-4">نقص خودمراقبتی</h3>
+                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-3"><div class="bg-blue-500 h-2.5 rounded-full" style="width: 45%"></div></div>
+            </div>
+             <!-- Card 7 -->
+            <div class="card-item bg-white rounded-2xl shadow-md p-5 text-center cursor-pointer transition-all duration-300 border-2 border-transparent hover:shadow-xl" data-index="6">
+                 <div class="mx-auto bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center">
+                    <svg class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+                </div>
+                <h3 class="text-lg text-blue-700 mt-4">مقابله غیرمؤثر</h3>
+                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-3"><div class="bg-yellow-500 h-2.5 rounded-full" style="width: 55%"></div></div>
+            </div>
+        </main>
+        
+        <!-- Details Section (Initially Hidden) -->
+        <section id="details-container" class="bg-white rounded-2xl shadow-lg border-t-4 border-blue-500"></section>
+
+        <!-- Footer Section -->
+        <footer class="text-center mt-12 p-6 bg-white rounded-2xl shadow-lg text-gray-600">
+             <p class="text-lg"><strong>کانال تلگرام:</strong> <a href="https://t.me/psychiatric_nurse" target="_blank" class="text-blue-500 hover:underline">@psychiatric_nurse</a></p>
+             <p class="mt-2 text-lg"><strong>وب‌سایت:</strong> <a href="http://www.psynurse.ir" target="_blank" class="text-blue-500 hover:underline">www.psynurse.ir</a></p>
+             <p class="mt-4 text-base text-gray-500">&copy; ۲۰۲۴ - تمامی حقوق محفوظ است.</p>
+        </footer>
+    </div>
+
+    <script>
+        const diagnosisData = [
+            {
+                title: "۱. فرآیند تفکر مختل",
+                description: "این تشخیص به وضعیتی اطلاق می‌شود که در آن فرد دچار اختلال در عملیات و فعالیت‌های شناختی می‌شود. در اسکیزوفرنی، این وضعیت عمدتاً به صورت هذیان (باورهای ثابت و غلط)، پارانویا و تفکر آشفته ظاهر می‌شود.",
+                imageUrl: "https://images.unsplash.com/photo-1589996428795-6511135431b3?q=80&w=1974&auto=format&fit=crop",
+                interventions: [
+                    { "text": "ایجاد یک رابطه درمانی مبتنی بر اعتماد و ثبات از طریق تماس‌های مکرر و کوتاه.", "rationale": "ثبات و صداقت باعث ایجاد اعتماد می‌شود که برای بیماری که شکاک است و واقعیت را اشتباه تفسیر می‌کند، ضروری است." },
+                    { "text": "استفاده از زبان واضح، ساده و عینی. از به کار بردن اصطلاحات انتزاعی یا مبهم خودداری کنید.", "rationale": "تفکر آشفته و عینی، پردازش اطلاعات پیچیده یا انتزاعی را برای بیمار دشوار می‌کند و خطر تفسیر نادرست را افزایش می‌دهد." },
+                    { "text": "با هذیان بیمار بحث یا آن را به چالش نکشید. در عوض، بر احساسات زمینه‌ای تمرکز کرده و به آرامی واقعیت را ارائه دهید.", "rationale": "با تأیید احساس و جهت‌دهی مجدد به واقعیت، پرستار بدون تقویت سایکوز، اعتماد ایجاد کرده و اضطراب را کاهش می‌دهد." }
+                ]
+            },
+            {
+                title: "۲. ادراک حسی مختل",
+                description: "این تشخیص به وضعیتی اشاره دارد که در آن فرد تغییری در میزان یا الگوی محرک‌های ورودی را تجربه می‌کند. در اسکیزوفرنی، این وضعیت معمولاً به صورت توهمات شنیداری یا دیداری است.",
+                imageUrl: "https://images.unsplash.com/photo-1508921340878-ba53e1f416ec?q=80&w=2070&auto=format&fit=crop",
+                interventions: [
+                    { "text": "با رویکردی آرام و غیرتهدیدآمیز به بیمار نزدیک شوید.", "rationale": "یک رویکرد مضطرب یا عجولانه می‌تواند به عنوان تهدید تفسیر شده و اضطراب و تحریفات ادراکی بیمار را افزایش دهد." },
+                    { "text": "توهم را تأیید یا انکار نکنید. درک خود از واقعیت را به سادگی و آرامی بیان کنید. برای مثال، «من می‌دانم که این صداها برای شما واقعی هستند، اما من آن­ها را نمی‌شنوم».", "rationale": "این پاسخ ضمن ارائه یک واقعیت متفاوت، تأیید می‌کند که تجربه بیمار برای او واقعی است." },
+                    { "text": "در صورت وجود توهمات آمرانه، اقدامات ایمنی فوری را اجرا کنید.", "rationale": "پاسخ مثبت به سؤال «آیا صداها به شما می‌گویند کاری انجام دهید؟»، بلافاصله مشخصات خطر بیمار را به «خطر قریب‌الوقوع» تغییر می‌دهد." }
+                ]
+            },
+            {
+                title: "۳. خطر رفتار خودکشی",
+                description: "این تشخیص به آسیب‌پذیری فرد نسبت به اقدامات خودکشی است. عوامل خطر شامل توهمات آمرانه، هذیان‌های گزند و آسیب، افسردگی، ناامیدی، انزوای اجتماعی و کنترل تکانه ضعیف است.",
+                imageUrl: "https://images.unsplash.com/photo-1593011033157-ec5613894e64?q=80&w=2070&auto=format&fit=crop",
+                interventions: [
+                    { "text": "اقدامات احتیاطی ایمنی را بر اساس سطح خطر اجرا کنید: نظارت مداوم یک به یک برای خطر بالا.", "rationale": "نظارت مستقیم مؤثرترین راه برای جلوگیری از عمل کردن بیمار بر اساس تکانه‌های خودکشی است." },
+                    { "text": "با حذف تمام وسایل بالقوه خطرناک یک محیط امن ایجاد کنید.", "rationale": "این کنترل محیطی، ابزارهای بیمار برای آسیب رساندن به خود را کاهش می‌دهد." },
+                    { "text": "یک رابطه درمانی ایجاد کنید تا بیمار را تشویق کنید افکار خودکشی را به کارکنان گزارش دهد.", "rationale": "یک رابطه مبتنی بر اعتماد احتمال استفاده بیمار از پرسنل به عنوان یک منبع در هنگام بحران را افزایش می‌دهد." }
+                ]
+            },
+            {
+                title: "۴. خطر خشونت نسبت به دیگران",
+                description: "این تشخیص به آسیب‌پذیری فرد نسبت به رفتارهایی اطلاق می‌شود که می‌تواند برای دیگران مضر باشد. عوامل خطر شامل هذیان‌های پارانوئید، توهمات آمرانه، و کنترل تکانه ضعیف است.",
+                imageUrl: "https://images.unsplash.com/photo-1605705709219-93f5434e3654?q=80&w=1974&auto=format&fit=crop",
+                interventions: [
+                    { "text": "نگرش آرام و غیرمقابله‌ای خود را حفظ کنید.", "rationale": "رفتار آرام پرستار می‌تواند به کاهش بی‌قراری بیمار کمک کند." },
+                    { "text": "از تکنیک‌های آرام‌سازی کلامی استفاده کنید. احساسات بیمار را تأیید کنید و گزینه‌ و کمک ارائه دهید.", "rationale": "آرام‌سازی کلامی به بیمار کمک می‌کند احساس کند شنیده شده و حس کنترل را دوباره به دست آورد." },
+                    { "text": "از انزوا یا محدودیت فیزیکی تنها به عنوان آخرین راه‌حل استفاده کنید.", "rationale": "انزوا و محدودیت فیزیکی اقدامات ایمنی اضطراری هستند، نه تنبیه." }
+                ]
+            },
+            {
+                title: "۵. اختلال در تعامل اجتماعی",
+                description: "این تشخیص به معنای کمیت ناکافی یا کیفیت غیرمؤثر تعاملات اجتماعی است. عوامل مرتبط شامل فرآیندهای تفکر آشفته، بی‌اعتمادی، و انزوای اجتماعی است.",
+                imageUrl: "https://images.unsplash.com/photo-1504203893358-bf97a8ab1532?q=80&w=2070&auto=format&fit=crop",
+                interventions: [
+                    { "text": "از طریق تعاملات کوتاه، مکرر و بدون تقاضا، یک رابطه مبتنی بر اعتماد ایجاد کنید.", "rationale": "برای یک بیمار منزوی و بی‌اعتماد، تماس‌های کوتاه و مداوم، کمتر تهدیدآمیز هستند و به ایجاد پایه‌ای از ایمنی و اعتماد کمک می‌کنند." },
+                    { "text": "مشارکت در فعالیت‌های گروهی را تشویق کنید، اما بیمار را مجبور نکنید. با فعالیت‌های یک به یک شروع کرده و به تدریج به گروه‌های کوچک بروید.", "rationale": "یک رویکرد تدریجی به بیمار کمک می‌کند تا مهارت‌های اجتماعی و اعتماد به نفس خود را به روشی غیرتهدیدآمیز ایجاد کند." },
+                    { "text": "برای هر تلاش اجتماعی هرچند کوچک، تقویت مثبت ارائه دهید.", "rationale": "بازخورد مثبت عزت نفس را افزایش داده و تکرار رفتارهای اجتماعی مطلوب را تشویق می‌کند." }
+                ]
+            },
+            {
+                title: "۶. نقص خودمراقبتی",
+                description: "این تشخیص به مجموعه‌ای از رفتارهای فرهنگی اطلاق می‌شود که در آن فرد در حفظ استاندارد پذیرفته‌شده اجتماعی سلامت و بهزیستی شکست می‌خورد. عوامل مرتبط شامل علائم منفی (بی‌ارادگی) و اختلال شناختی است.",
+                imageUrl: "https://images.unsplash.com/photo-1528145205413-40a2322303a7?q=80&w=1974&auto=format&fit=crop",
+                interventions: [
+                    { "text": "یک برنامه روزانه ساختاریافته که شامل زمان‌های مشخصی برای بهداشت، لباس پوشیدن و وعده‌های غذایی است، تدوین کنید.", "rationale": "یک روال قابل پیش‌بینی، بار شناختی برنامه‌ریزی و تصمیم‌گیری را کاهش می‌دهد و انجام وظایف را آسان‌تر می‌کند." },
+                    { "text": "استقلال را تشویق کنید اما در صورت نیاز کمک ارائه دهید. وظایف را به مراحل کوچک و قابل مدیریت تقسیم کنید.", "rationale": "این رویکرد عزت نفس را تقویت کرده و از ناامیدی ناشی از مواجهه با یک کار پیچیده جلوگیری می‌کند." },
+                    { "text": "برای هر کار مراقبت از خود که انجام می‌شود، تقویت مثبت ارائه دهید.", "rationale": "تمجید و قدردانی می‌تواند به مقابله با بی‌ارادگی و عزت نفس پایین کمک کرده و انگیزه برای تلاش بیشتر را فراهم کند." }
+                ]
+            },
+            {
+                title: "۷. مقابله غیرمؤثر",
+                description: "این تشخیص به الگویی از ارزیابی نامعتبر استرس‌زاها، با تلاش‌های شناختی و/یا رفتاری اطلاق می‌شود که در مدیریت خواسته‌های مرتبط با بهزیستی شکست می‌خورد.",
+                imageUrl: "https://images.unsplash.com/photo-1579792863484-8eda4d471b3a?q=80&w=2062&auto=format&fit=crop",
+                interventions: [
+                    { "text": "به بیمار در شناسایی استرس‌زاها و الگوهای مقابله‌ای شخصی خود کمک کنید.", "rationale": "آگاهی اولین قدم به سوی تغییر است. کمک به بیمار برای ارتباط دادن استرس‌زاها به پاسخ‌هایش، یادگیری راهکاهای جدید را تسهیل می‌کند." },
+                    { "text": "به بیمار در تعیین اهداف کوچک، واقع‌بینانه و قابل دستیابی کمک کنید.", "rationale": "موفقیت در دستیابی به اهداف کوچک، خودکارآمدی و حس کنترل را ایجاد می‌کند." },
+                    { "text": "استفاده از تکنیک‌های مدیریت استرس مانند تنفس عمیق، ذهن‌آگاهی و ورزش را آموزش داده و تشویق کنید.", "rationale": "این تکنیک‌ها ابزارهای عملی برای مدیریت اضطراب و استرس را در اختیار بیمار قرار می‌دهند." }
+                ]
+            }
+        ];
+
+        const cards = document.querySelectorAll('.card-item');
+        const detailsContainer = document.getElementById('details-container');
+        let activeCard = null;
+
+        cards.forEach(card => {
+            card.addEventListener('click', (e) => {
+                const clickedCard = e.currentTarget;
+
+                // If clicking the currently active card, close the details
+                if (activeCard === clickedCard) {
+                    hideDetails();
+                    return;
+                }
+
+                // Remove active state from previous card
+                if (activeCard) {
+                    activeCard.classList.remove('card-active');
+                }
+
+                // Set new active card
+                activeCard = clickedCard;
+                activeCard.classList.add('card-active');
+
+                // Get data and render details
+                const index = parseInt(clickedCard.dataset.index);
+                renderDetails(index);
+            });
+        });
+        
+        function hideDetails() {
+            if (activeCard) {
+                activeCard.classList.remove('card-active');
+                activeCard = null;
+            }
+            detailsContainer.classList.remove('active');
+        }
+
+        function renderDetails(index) {
+            const data = diagnosisData[index];
+            if (!data) return;
+
+            // Generate interventions HTML
+            const interventionsHtml = data.interventions.map(item => `
+                <li class="p-4 bg-gray-50 rounded-lg border-r-4 border-blue-400">
+                    <p><strong>مداخله:</strong> ${item.text}</p>
+                    <p class="mt-2 text-gray-600 rationale-text"><strong>منطق:</strong> ${item.rationale}</p>
+                </li>
+            `).join('');
+
+            // Generate the full details HTML
+            detailsContainer.innerHTML = `
+                <div class="relative">
+                    <button id="close-details" class="absolute top-0 left-0 text-gray-500 hover:text-red-600 transition-colors">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2 2m2-2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </button>
+                    <h2 class="text-3xl text-blue-700 mb-4 text-center">${data.title}</h2>
+                    <p class="mb-4 text-gray-700 text-base border-t pt-4 readable-text">${data.description}</p>
+                    <img src="${data.imageUrl}" alt="تصویر نمادین" class="w-full h-48 md:h-64 rounded-lg my-4 object-cover">
+                    <h4 class="text-2xl text-gray-800 border-t pt-4 mt-4 mb-2">مداخلات پرستاری و منطق علمی</h4>
+                    <ul class="space-y-4 text-base readable-text">${interventionsHtml}</ul>
+                </div>
+            `;
+            
+            // Add event listener to the new close button
+            document.getElementById('close-details').addEventListener('click', hideDetails);
+
+            // Show the container and scroll to it
+            detailsContainer.classList.add('active');
+            detailsContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    </script>
+</body>
+</html>
+
